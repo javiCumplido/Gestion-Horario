@@ -1,0 +1,277 @@
+:root {
+  --bg-color: #fbf7f9; /* Fondo blanco roto con un matiz rosado muy sutil */
+  --bg-card: #ffffff; /* Tarjeta principal blanca pura para contraste limpio */
+  --text-main: #2e1522; /* Ciruela oscuro en lugar de negro */
+  --text-muted: #785868; /* Malva apagado para subtítulos y etiquetas */
+  --border-color: #ebd8e1; /* Borde rosa empolvado suave */
+  --btn-bg: #c93b76; /* Frambuesa medio elegante */
+  --btn-text: #ffffff; /* Texto blanco nítido */
+  --btn-hover: #a82b5f; /* Frambuesa más profundo al pasar el ratón */
+  --table-head: #f5e6ed; /* Cabecera de tabla rosa pálido */
+  --dashed-border: #cfaec0; /* Bordes discontinuos malva claro */
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-size: 16px;
+  width: 100%;
+  font-family: sans-serif;
+}
+
+body {
+  width: 87.5%; /* 700 * 100 / 800 */
+  margin: 0 auto;
+  padding: 1.875rem 0; /* 30 / 16 */
+  background-color: var(--bg-color);
+  color: var(--text-main);
+}
+
+h1 {
+  font-size: 2.1875rem; /* 35 / 16 */
+  text-align: center;
+  margin: 0 0 0.9375rem; /* 15 / 16 */
+  color: var(--text-main);
+}
+
+h3 {
+  font-size: 1.25rem; /* 20 / 16 */
+  text-align: center;
+  margin: 0 0 1.5625rem; /* 25 / 16 */
+  color: var(--text-muted);
+}
+
+header {
+  text-align: center;
+  margin: 0 0 1.25rem; /* 20 / 16 */
+}
+
+article {
+  text-align: center;
+  margin: 0 0 1.25rem; /* 20 / 16 */
+}
+
+label {
+  font-weight: 800;
+  font-size: 1.25rem; /* 20 / 16 */
+}
+
+input,
+select,
+option,
+button,
+a {
+  font-size: 0.875rem; /* 14 / 16 */
+}
+
+/* Puntero de mano para todos los elementos interactivos */
+button,
+a,
+select,
+input[type="submit"],
+input[type="button"],
+input[type="reset"] {
+  cursor: pointer;
+}
+
+main {
+  position: relative;
+  width: 81.25%; /* 650 * 100 / 800 */
+  margin: 0 auto;
+  padding: 1.5625rem; /* 25 / 16 */
+  border-radius: 0.5rem; /* 8 / 16 */
+  background-color: var(--bg-card);
+  border: 0.0625rem solid var(--border-color); /* 1 / 16 */
+  box-shadow: 0 0.25rem 1rem rgba(46, 21, 34, 0.05);
+}
+
+main > div {
+  position: absolute;
+  right: 1.25rem; /* 20 / 16 */
+  top: 1.25rem; /* 20 / 16 */
+  background-color: var(--table-head);
+  width: 15.385%; /* 100 * 100 / 650 */
+  border-radius: 0.625rem; /* 10 / 16 */
+  line-height: 1.875rem; /* 30 / 16 */
+  text-align: center;
+  border: 0.0625rem solid var(--border-color);
+  box-shadow: 0 0.25rem 0.75rem rgba(46, 21, 34, 0.08);
+}
+
+main form {
+  width: 46.154%; /* 300 * 100 / 650 */
+  margin: 0 auto;
+  padding: 0.625rem 0; /* 10 / 16 */
+}
+
+main form label {
+  display: block;
+  margin: 0 0 0.375rem; /* 6 / 16 */
+  color: var(--text-muted);
+}
+
+main form select,
+main form p,
+main form input[type="text"] {
+  display: block;
+  width: 100%;
+  margin: 0 0 1.25rem; /* 20 / 16 */
+  padding: 0.5rem 0.625rem; /* 8 / 16, 10 / 16 */
+  border: 0.0625rem solid var(--border-color);
+  border-radius: 0.25rem; /* 4 / 16 */
+  background-color: var(--bg-color);
+  font-family: inherit;
+  color: var(--text-main);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+main form select:hover,
+main form input[type="text"]:focus {
+  outline: none;
+  border-color: var(--btn-bg);
+  box-shadow: 0 0 0 0.1875rem rgba(201, 59, 118, 0.12);
+}
+
+main form select:hover {
+  transform: scale(1.01);
+}
+
+input[type="submit"],
+button,
+a {
+  -webkit-appearance: none;
+  appearance: none;
+  display: inline-block;
+  vertical-align: middle;
+  font-family: inherit;
+  box-sizing: border-box;
+  width: 5.3125rem; /* 85 / 16 */
+  height: 1.875rem; /* 30 / 16 */
+  line-height: 1.875rem; /* 30 / 16 */
+  text-align: center;
+  text-decoration: none;
+  border-radius: 0.25rem; /* 4 / 16 */
+  border: none;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  font-weight: 600;
+  /* Transición suave estilo minimalista */
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+input[type="submit"] img,
+button img,
+a img {
+  display: inline-block;
+  vertical-align: middle;
+  margin: -0.1875rem 0 0 0.25rem; /* -3 / 16, 4 / 16 */
+}
+
+main form input[type="submit"] {
+  margin: 0 0.9375rem 0 0; /* 15 / 16 */
+}
+
+/* Ampliación sutil al pasar el ratón */
+input[type="submit"]:hover,
+button:hover,
+a:hover {
+  background-color: var(--btn-hover);
+  transform: translateY(-0.0625rem) scale(1.03);
+  box-shadow: 0 0.25rem 0.625rem rgba(46, 21, 34, 0.15);
+}
+
+/* Reducción sutil al hacer clic */
+input[type="submit"]:active,
+button:active,
+a:active {
+  transform: translateY(0) scale(0.96);
+  box-shadow: 0 0.125rem 0.25rem rgba(46, 21, 34, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.9375rem auto 0; /* 15 / 16 */
+}
+
+th,
+td {
+  border: 0.0625rem solid #f0e1e8;
+  padding: 0.625rem; /* 10 / 16 */
+  text-align: center;
+  vertical-align: middle;
+}
+
+th {
+  background-color: var(--table-head);
+  color: var(--text-main);
+  font-weight: 800;
+  padding: 0.9375rem 0.625rem; /* 15 / 16, 10 / 16 */
+  border-bottom: 0.0625rem solid var(--border-color);
+}
+
+td {
+  height: 6rem; /* 70 / 16 */
+}
+
+td > div {
+  position: relative;
+  width: inherit;
+}
+
+td a {
+  width: 5.625rem; /* 90 / 16 */
+  height: 2.5rem; /* 40 / 16 */
+  line-height: 2.5rem; /* 40 / 16 */
+  margin: 0 auto;
+  background-color: transparent;
+  color: var(--text-muted);
+  border: 0.0625rem dashed var(--dashed-border); /* 1 / 16 */
+  box-shadow: none;
+  font-weight: normal;
+}
+
+td > div > a {
+  position: absolute;
+  width: 1.5rem;
+  height: 1.5rem;
+  line-height: 1.5rem;
+  top: -35px;
+}
+
+td > div > a > img {
+  margin: 0;
+  text-align: center;
+}
+
+td > div > a:nth-of-type(1) {
+  right: 1.3rem;
+}
+
+td > div > a:nth-of-type(2) {
+  right: -0.4rem;
+}
+
+/* Ampliación y reducción también para los enlaces de la tabla */
+td a:hover {
+  background-color: var(--table-head);
+  color: var(--btn-bg);
+  border-color: var(--btn-bg);
+  transform: scale(1.03);
+  box-shadow: none;
+}
+
+td a:active {
+  transform: scale(0.96);
+}
